@@ -1,0 +1,36 @@
+Wanderlust Voyages — Tour & Travel Website (PHP + MySQL)
+========================================================
+
+Personal project (Jan 2023 – May 2023): responsive fictional agency site with
+destination filtering, booking forms, and a live-style contact support board.
+
+REQUIREMENTS
+  - PHP 8.0+ with PDO MySQL extension
+  - MySQL 5.7+ or MariaDB 10.3+
+
+QUICK START (Windows / XAMPP)
+  1. Start Apache and MySQL in XAMPP.
+  2. Open phpMyAdmin or MySQL CLI and run:
+       CREATE DATABASE tour_travel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+       USE tour_travel;
+       SOURCE path/to/tour-travel-website/database/schema.sql;
+  3. Copy includes/config.example.php to includes/config.php if defaults differ.
+  4. From the tour-travel-website folder:
+       php -S localhost:8080
+  5. Open http://localhost:8080/setup.php — all checks should pass.
+  6. Browse http://localhost:8080/index.php
+
+PAGES
+  index.php         Home + featured destinations
+  destinations.php  Filter by category (URL + instant JS filter)
+  book.php          Booking form → bookings table
+  contact.php       Contact form + live message board
+  api/messages.php  JSON feed for the support board (polled by main.js)
+  setup.php         One-time environment check
+
+DEMO MODE
+  If MySQL is not running, destinations still load from built-in sample data.
+  Bookings and contact saves require a working database.
+
+DEPLOYMENT NOTE
+  GitHub Pages cannot run PHP. Use shared hosting with PHP/MySQL, or local demo.

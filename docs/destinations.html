@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Destinations — Wanderlust Voyages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Wanderlust<span>Voyages</span></a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html" class="is-active">Destinations</a></li>
+        <li><a href="book.html">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="main" class="container section tight-top">
+    <div class="section-head">
+      <h1>Destinations</h1>
+      <p class="muted">Filter packages by vibe — shareable URLs and instant filtering.</p>
+    </div>
+    <div class="filters" role="tablist" data-filter-bar>
+      <a class="filter-chip is-active" href="destinations.html" data-filter="all">All</a>
+      <a class="filter-chip" href="destinations.html?category=beach" data-filter="beach">Beach</a>
+      <a class="filter-chip" href="destinations.html?category=mountain" data-filter="mountain">Mountain</a>
+      <a class="filter-chip" href="destinations.html?category=city" data-filter="city">City</a>
+      <a class="filter-chip" href="destinations.html?category=adventure" data-filter="adventure">Adventure</a>
+    </div>
+    <p class="muted" id="emptyState" hidden>No destinations match this filter.</p>
+    <div class="card-grid" id="destinationGrid"></div>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>&copy; 2026 Made with &hearts; by <strong>Shreshth Tyagi</strong></p></div></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book — Wanderlust Voyages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Wanderlust<span>Voyages</span></a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="site-nav"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="book.html" class="is-active">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main id="main" class="container section tight-top">
+    <div class="section-head"><h1>Book a package</h1><p class="muted">Submit a booking request (demo uses your browser only).</p></div>
+    <div id="bookErrors" class="notice notice-warn" role="alert" hidden></div>
+    <div id="bookSuccess" class="notice notice-success" hidden><strong>Request received!</strong> <a href="book.html">Book again</a></div>
+    <form id="bookForm" class="form-grid">
+      <label class="field"><span>Full name</span><input type="text" name="full_name" required maxlength="120" /></label>
+      <label class="field"><span>Email</span><input type="email" name="email" required maxlength="190" /></label>
+      <label class="field field-span"><span>Destination</span><select name="destination_id" id="bookDestination" required></select></label>
+      <label class="field"><span>Travel date</span><input type="date" name="travel_date" required /></label>
+      <label class="field"><span>Party size</span><input type="number" name="party_size" min="1" max="20" value="2" /></label>
+      <label class="field field-span"><span>Notes</span><textarea name="notes" rows="4" maxlength="2000"></textarea></label>
+      <div class="field-span"><button class="btn btn-primary" type="submit">Submit booking request</button></div>
+    </form>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><p>&copy; 2026 Made with &hearts; by <strong>Shreshth Tyagi</strong></p></div></footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

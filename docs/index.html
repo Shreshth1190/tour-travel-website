@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — Wanderlust Voyages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Wanderlust<span>Voyages</span></a>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" id="navToggle">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="is-active">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="book.html">Book</a></li>
+          <li><a href="contact.html">Contact &amp; support</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="container section" style="padding-top: 1rem; padding-bottom: 0;">
+      <div class="notice notice-warn" role="status">
+        <strong>Live portfolio demo</strong> on GitHub Pages. Full stack (PHP + MySQL) source is in the <a href="https://github.com/Shreshth1190/tour-travel-website">repository root</a>.
+      </div>
+    </section>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Personal project · Jan 2023 – May 2023</p>
+          <h1>Go further, stress less — curated trips for real explorers.</h1>
+          <p class="lead">Wanderlust Voyages is a fictional tour and travel agency. Browse destinations, book packages, and reach agents on a live-style support board.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="destinations.html">Browse destinations</a>
+            <a class="btn btn-ghost" href="book.html">Book a package</a>
+          </div>
+        </div>
+        <div class="hero-card" role="presentation">
+          <div class="hero-stat"><span class="stat-label">Destinations</span><span class="stat-value">6</span><span class="stat-note">Beach, mountain, city &amp; adventure</span></div>
+          <div class="hero-stat"><span class="stat-label">Support feed</span><span class="stat-value">Live</span><span class="stat-note">Auto-refreshing message board</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="container section">
+      <div class="section-head"><h2>Featured getaways</h2><p class="muted">Filter by category on the destinations page.</p></div>
+      <div class="card-grid" id="featuredGrid"></div>
+    </section>
+    <section class="band">
+      <div class="container band-grid">
+        <div><h2>What this project demonstrates</h2><p class="muted">Responsive site for a fictional agency — destination filtering, booking forms, and real-time-style contact support.</p></div>
+        <ul class="checklist">
+          <li>HTML, CSS, JavaScript, PHP, MySQL</li>
+          <li>Destination filtering and package booking</li>
+          <li>Live support board (browser storage on this demo)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><p class="footer-brand">Wanderlust Voyages</p><p class="muted">Fictional agency — Jan 2023 to May 2023.</p></div>
+      <div><p class="footer-title">Stack</p><p class="muted">HTML, CSS, JavaScript, PHP, MySQL</p></div>
+      <div><p class="footer-title">Quick links</p><p class="muted"><a href="destinations.html">Destinations</a> · <a href="book.html">Book</a> · <a href="contact.html">Support</a></p></div>
+    </div>
+    <div class="container footer-bottom"><p>&copy; 2026 Made with &hearts; by <strong>Shreshth Tyagi</strong></p></div>
+  </footer>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
